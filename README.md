@@ -1,2 +1,3 @@
 # todolist_app
-A website app or a website that allows users to add, edit, delete and save tasks 
+A website app or a website that allows users to add, edit, delete and save tasks
+Updated project documentation
